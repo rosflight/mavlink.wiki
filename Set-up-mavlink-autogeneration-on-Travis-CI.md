@@ -1,6 +1,6 @@
  - Modify `.travis.yml`, `update_c_library.sh`, and `travis_update_generated_repos.sh` to your GitHub repos and mavlink dialects
  - Create a bot user on GitHub
- - Give the bot user write access to the `mavlink_c_library` repo (I did this by adding the bot user as an external collaborator"
+ - Give the bot user write access to the `mavlink_c_library` repo (I did this by adding the bot user as an external collaborator
  - Create a personal access token for the bot user, and check the `repo/public_repo` scope permission
- - Enable Travis CI for the mavlink repository
+ - Enable Travis CI for the `mavlink` repository
  - In the Travis CI settings set the `GH_TOKEN` environment variable to the personal access token
